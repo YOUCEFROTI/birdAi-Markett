@@ -1,0 +1,59 @@
+birdai-market/
+
+backend/
+frontend/
+mobile/
+ai-service/
+admin-dashboard/
+docker/
+docs/
+backend/
+ ├ server.js
+ ├ package.json
+ ├ config/
+ ├ models/
+ ├ routes/
+ ├ controllers/
+ └ middleware/
+npm install
+npm start
+frontend/
+
+ ├ pages/
+ ├ components/
+ ├ styles/
+ ├ services/
+ └ package.json
+npm install
+npm run dev
+mobile/
+
+ ├ lib/
+ │ ├ screens/
+ │ ├ services/
+ │ └ main.dart
+flutter pub get
+flutter run
+ai-service/
+
+ ├ model/
+ ├ train.py
+ ├ predict.py
+ └ api.py
+python api.py
+admin-dashboard/
+
+ ├ pages/
+ ├ components/
+ ├ charts/
+ └ services/
+npm install
+npm run dev
+docker/
+
+ ├ docker-compose.yml
+ ├ backend.Dockerfile
+ ├ ai.Dockerfile
+ └ nginx.conf
+docker-compose up
+Initial project upload
